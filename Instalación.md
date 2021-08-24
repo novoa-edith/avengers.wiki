@@ -1,0 +1,3 @@
+### Pasos
+
+Ejecutar `npm install`
